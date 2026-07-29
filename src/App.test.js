@@ -1,8 +1,17 @@
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders CM title', () => {
+test('shows the Yooshin mark on home', () => {
   render(<App />);
-  const title = screen.getByText(/CM 대가산출 시스템/i);
-  expect(title).toBeInTheDocument();
+  expect(screen.getByLabelText('유신 홈')).toBeInTheDocument();
+});
+
+test('navigates between calculator pages from the sidebar', () => {
+  render(<App />);
+
+  fireEvent.click(screen.getByRole('button', { name: 'CM 대가 산출' }));
+  expect(screen.getByRole('heading', { name: 'CM 대가 산출' })).toBeInTheDocument();
+
+  fireEvent.click(screen.getByRole('button', { name: '연봉 산정' }));
+  expect(screen.getByRole('heading', { name: '연봉 산정' })).toBeInTheDocument();
 });

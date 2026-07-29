@@ -7,9 +7,11 @@
 
 # testing
 /coverage
+/.omo
 
 # production
 /build
+/public/pdf.worker.mjs
 
 # misc
 .DS_Store
