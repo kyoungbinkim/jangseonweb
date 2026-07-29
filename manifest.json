@@ -1,6 +1,6 @@
 {
-  "short_name": "CM 대가산출",
-  "name": "CM 대가산출 시스템 - 김장선",
+  "short_name": "유신 업무 도구",
+  "name": "유신 CM 대가 및 연봉 산정 도구",
   "icons": [
     {
       "src": "favicon.ico",
@@ -8,18 +8,18 @@
       "type": "image/x-icon"
     },
     {
-      "src": "yooshin.png",
+      "src": "logo192.png",
       "type": "image/png",
       "sizes": "192x192"
     },
     {
-      "src": "yooshin.png",
+      "src": "logo512.png",
       "type": "image/png",
       "sizes": "512x512"
     }
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#102b32",
+  "background_color": "#eef2f3"
 }
