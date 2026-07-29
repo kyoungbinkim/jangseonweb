@@ -3,7 +3,8 @@ import App from './App';
 
 test('shows the Yooshin mark on home', () => {
   render(<App />);
-  expect(screen.getByLabelText('유신 홈')).toBeInTheDocument();
+  expect(screen.getByRole('img', { name: '유신 홈' })).toBeInTheDocument();
+  expect(screen.getByRole('img', { name: '유신 브랜드' })).toBeInTheDocument();
 });
 
 test('navigates between calculator pages from the sidebar', () => {
